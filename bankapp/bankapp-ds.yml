@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
       - name: bankapp
-        image: jysh06/bankapp:v4
+        image: jysh06/bankapp:v11
         ports:
         - containerPort: 8080
         env:
